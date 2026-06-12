@@ -1,0 +1,14 @@
+@font-face {
+  font-family: Vazir;
+  src: url(../../assets/fonts/vazir/Vazir-Light.eot) format('eot');
+}
+
+@font-face {
+  font-family: Vazir;
+  src: url(../../assets/fonts/vazir/Vazir-Light.ttf) format('ttf');
+}
+
+@font-face {
+  font-family: Vazir;
+  src: url(../../assets/fonts/vazir/Vazir-Light.woff2) format('woff2');
+}

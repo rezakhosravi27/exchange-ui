@@ -1,0 +1,9 @@
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+build
+**/routeTree.gen.ts
+**/.git
+**/.svn
+**/.hg
+**/node_modules
